@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Mini_CTF</title>
+</head>
+<body>
+    <h1 class="main-title">Hello World</h1>
+    <hr>
+    <h2 class="login-title">Login</h2>
+
+    <input class="user-input" id="username" type="text" placeholder="Username">
+    <br>
+    <br>
+    <input class="password-input" id="password" type="password" placeholder="Password">
+    <br>
+    <br>
+    <button class="button" id="loginBtn">Kirish</button>
+
+    <!-- Login & parollar: -->
+    <!-- Username: admin | Parol: 1234 -->
+    <!-- Username: test | Parol: test123 -->
+    <!-- Username: user | Parol: passw0rd -->
+    <!-- Username: root | Parol: toor -->
+    <!-- Haqiqiy flag uchun to'g'ri loginni toping! -->
+
+    <div id="hideFlag" style="display:none;">CTF{Yokubov_</div>
+
+    <script>
+        (function(){
+            const APPLE_ID = 'Yokubov';
+            const ORANGE_KEY = 'R9tG4xW2zB';
+
+            const bananaInput = document.getElementById('username');
+            const grapeInput = document.getElementById('password');
+            const carrotBtn = document.getElementById('loginBtn');
+
+            carrotBtn.addEventListener('click', function(){
+                const u = (bananaInput.value || '').trim();
+                const p = (grapeInput.value || '');
+
+                if(u === APPLE_ID && p === ORANGE_KEY){
+                    setTimeout(function(){
+                        window.location.href = 'flag.html';
+                    }, 2000);
+                } else {
+                    alert('Username yoki password notoʻgʻri');
+                }
+            });
+        })();
+    </script>
+</body>
+</html>

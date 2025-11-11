@@ -1,0 +1,92 @@
+body {
+    background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-title {
+    color: #3b82f6;
+    font-size: 2.5rem;
+    margin-top: 40px;
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+.login-title {
+    color: #6366f1;
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+input[type="text"], input[type="password"] {
+    width: 260px;
+    padding: 10px;
+    margin: 6px 0;
+    border: 1px solid #c7d2fe;
+    border-radius: 6px;
+    font-size: 1rem;
+    background: #f1f5f9;
+    transition: border-color 0.2s;
+}
+input[type="text"]:focus, input[type="password"]:focus {
+    border-color: #6366f1;
+    outline: none;
+}
+
+.button {
+    background: #6366f1;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+    box-shadow: 0 2px 8px rgba(99,102,241,0.08);
+    transition: background 0.2s;
+}
+.button:hover {
+    background: #3b82f6;
+}
+
+hr {
+    width: 80%;
+    border: none;
+    border-top: 2px solid #c7d2fe;
+    margin: 30px 0 20px 0;
+}
+
+#hideFlag {
+    display: none;
+}
+
+/* Flag page styles */
+.flag-container {
+    margin-top: 40px;
+    padding: 20px;
+    border-radius: 8px;
+    background: #f1f5f9;
+    border: 1px solid #c7d2fe;
+    box-shadow: 0 2px 12px rgba(99,102,241,0.07);
+    font-size: 1.2rem;
+    color: #374151;
+    text-align: center;
+}
+
+.flag-title {
+    color: #6366f1;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.flag-note {
+    color: #64748b;
+    font-size: 1rem;
+    margin-top: 10px;
+    text-align: center;
+}
